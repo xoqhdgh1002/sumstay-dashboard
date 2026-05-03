@@ -22,3 +22,7 @@ export function addDays(dateStr: string, days: number): string {
   d.setDate(d.getDate() + days)
   return toKstDate(d)
 }
+
+export function now(): number {
+  return Date.now()
+}

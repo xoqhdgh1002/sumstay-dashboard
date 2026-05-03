@@ -1,0 +1,9 @@
+name = "sumstay-cron"
+main = "index.ts"
+compatibility_date = "2024-09-23"
+
+[triggers]
+crons = ["*/30 * * * *"]
+
+[vars]
+DASHBOARD_URL = "https://sumstay-dashboard.pages.dev"
